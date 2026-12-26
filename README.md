@@ -138,6 +138,7 @@ Prototype demonstrations use synthetic customer data and sample policy documents
 ## Team Details 
 
 **Team Name:** TheDebugger
+
 **Team Memebers:**
 - [Megha Patnaik](https://www.linkedin.com/in/megha-patnaik-2b619b405/)
 - [Gamana M](https://www.linkedin.com/in/gamana-m-0789bb382/)
